@@ -1,0 +1,22 @@
+[project]
+name = "traqueur-analytics"
+version = "0.1.0"
+description = "Track important things."
+authors = [{ name = "Sidharth Singh", email = "sidharth08singh@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pyspark>=3.5.0",
+    "delta-spark>=3.2.0"
+]
+
+[tool.uv]
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+    "pre-commit>=4.3.0",
+    "pytest>=8.4.2",
+    "ruff>=0.13.2",
+]
+# optional: configure index, etc.

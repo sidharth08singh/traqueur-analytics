@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+.env/
+venv/
+
+# uv
+.uv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark & Delta temporary files
+*.crc
+*.parquet.crc
+.DS_Store
+.spark-staging/
+.spark-local-*
+.derby/
+.metastore_db/
+__spark_libs__*/
+*.log
+
+# Delta Lake transaction logs (keep actual Delta tables!)
+**/_delta_log/*.tmp
+**/_delta_log/*.crc
+
+# Data lake outputs (keep raw CSV but ignore processed data)
+data/bronze/
+data/silver/
+data/gold/
+
+# Logs
+logs/
+*.log
+
+# VSCode / IDE
+.vscode/
+.idea/
